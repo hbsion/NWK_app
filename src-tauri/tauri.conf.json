@@ -1,0 +1,36 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "微客邦",
+  "version": "2.6.1",
+  "identifier": "com.beemin.nwk",
+  "build": {
+    "devUrl": "https://nwk.ikn.cc",
+    "frontendDist": "https://nwk.ikn.cc"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "微客邦",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis",
+      "dmg"
+    ],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ]
+  }
+}
